@@ -1,0 +1,249 @@
+=== netstat -s at start Mon Dec  8 00:23:53 MSK 2025 ===
+Ip:
+    Forwarding: 1
+    1542649 total packets received
+    0 forwarded
+    0 incoming packets discarded
+    1542541 incoming packets delivered
+    1366226 requests sent out
+    23 outgoing packets dropped
+    95 dropped because of missing route
+    OutTransmits: 1366226
+Icmp:
+    849 ICMP messages received
+    0 input ICMP message failed
+    ICMP input histogram:
+        destination unreachable: 849
+    855 ICMP messages sent
+    0 ICMP messages failed
+    ICMP output histogram:
+        destination unreachable: 855
+IcmpMsg:
+        InType3: 849
+        OutType3: 855
+Tcp:
+    10497 active connection openings
+    1331 passive connection openings
+    1375 failed connection attempts
+    221 connection resets received
+    40 connections established
+    1452000 segments received
+    1319177 segments sent out
+    5290 segments retransmitted
+    12 bad segments received
+    2634 resets sent
+Udp:
+    96299 packets received
+    855 packets to unknown port received
+    55 packet receive errors
+    77872 packets sent
+    47 receive buffer errors
+    3 send buffer errors
+    InCsumErrors: 8
+    IgnoredMulti: 13
+UdpLite:
+TcpExt:
+    5 resets received for embryonic SYN_RECV sockets
+    6 packets pruned from receive queue because of socket buffer overrun
+    1835 TCP sockets finished time wait in fast timer
+    1 time wait sockets recycled by time stamp
+    5282 packets rejected in established connections because of timestamp
+    PAWSOldAck: 8
+    16955 delayed acks sent
+    Quick ack mode was activated 2980 times
+    87411 packet headers predicted
+    85931 acknowledgments not containing data payload received
+    158607 predicted acknowledgments
+    TCPSackRecovery: 304
+    Detected reordering 856 times using SACK
+    1 congestion windows fully recovered without slow start
+    TCPDSACKUndo: 67
+    80 congestion windows recovered without slow start after partial ack
+    TCPLostRetransmit: 2072
+    TCPSackFailures: 12
+    1 timeouts in loss state
+    390 fast retransmits
+    6 retransmits in slow start
+    TCPTimeouts: 2876
+    TCPLossProbes: 2429
+    TCPLossProbeRecovery: 950
+    TCPSackRecoveryFail: 9
+    TCPBacklogCoalesce: 1604
+    TCPDSACKOldSent: 3512
+    TCPDSACKOfoSent: 823
+    TCPDSACKRecv: 1083
+    TCPDSACKOfoRecv: 4
+    392 connections reset due to unexpected data
+    87 connections reset due to early user close
+    290 connections aborted due to timeout
+    TCPSACKDiscard: 96
+    TCPDSACKIgnoredOld: 2
+    TCPDSACKIgnoredNoUndo: 415
+    TCPSpuriousRTOs: 2
+    TCPSackShifted: 560
+    TCPSackMerged: 846
+    TCPSackShiftFallback: 2204
+    TCPRcvCoalesce: 582045
+    TCPOFOQueue: 416942
+    TCPOFOMerge: 758
+    TCPChallengeACK: 10
+    TCPSYNChallenge: 12
+    TCPSpuriousRtxHostQueues: 18
+    TCPAutoCorking: 34500
+    TCPFromZeroWindowAdv: 1
+    TCPToZeroWindowAdv: 1
+    TCPWantZeroWindowAdv: 20
+    TCPSynRetrans: 63
+    TCPOrigDataSent: 378275
+    TCPHystartTrainDetect: 18
+    TCPHystartTrainCwnd: 609
+    TCPHystartDelayDetect: 20
+    TCPHystartDelayCwnd: 1105
+    TCPACKSkippedPAWS: 1
+    TCPACKSkippedSeq: 81
+    TCPACKSkippedChallenge: 3
+    TCPKeepAlive: 19447
+    TCPDelivered: 381545
+    TCPAckCompressed: 57770
+    TcpTimeoutRehash: 2586
+    TCPDSACKRecvSegs: 983
+    TCPDSACKIgnoredDubious: 104
+IpExt:
+    InNoRoutes: 4
+    InMcastPkts: 2207
+    OutMcastPkts: 2419
+    InBcastPkts: 13
+    InOctets: 4145276103
+    OutOctets: 912308650
+    InMcastOctets: 340360
+    OutMcastOctets: 445837
+    InBcastOctets: 2514
+    InNoECTPkts: 3055662
+    InECT0Pkts: 7544
+    InCEPkts: 527
+MPTcpExt:
+
+=== netstat -s at end Mon Dec  8 00:33:53 MSK 2025 ===
+Ip:
+    Forwarding: 1
+    1554746 total packets received
+    0 forwarded
+    0 incoming packets discarded
+    1554638 incoming packets delivered
+    1376964 requests sent out
+    23 outgoing packets dropped
+    95 dropped because of missing route
+    OutTransmits: 1376964
+Icmp:
+    864 ICMP messages received
+    0 input ICMP message failed
+    ICMP input histogram:
+        destination unreachable: 864
+    870 ICMP messages sent
+    0 ICMP messages failed
+    ICMP output histogram:
+        destination unreachable: 870
+IcmpMsg:
+        InType3: 864
+        OutType3: 870
+Tcp:
+    10711 active connection openings
+    1331 passive connection openings
+    1415 failed connection attempts
+    226 connection resets received
+    49 connections established
+    1463101 segments received
+    1330215 segments sent out
+    5343 segments retransmitted
+    12 bad segments received
+    2680 resets sent
+Udp:
+    97358 packets received
+    870 packets to unknown port received
+    55 packet receive errors
+    78844 packets sent
+    47 receive buffer errors
+    3 send buffer errors
+    InCsumErrors: 8
+    IgnoredMulti: 13
+UdpLite:
+TcpExt:
+    5 resets received for embryonic SYN_RECV sockets
+    6 packets pruned from receive queue because of socket buffer overrun
+    1842 TCP sockets finished time wait in fast timer
+    1 time wait sockets recycled by time stamp
+    5282 packets rejected in established connections because of timestamp
+    PAWSOldAck: 8
+    17084 delayed acks sent
+    Quick ack mode was activated 3009 times
+    89518 packet headers predicted
+    86857 acknowledgments not containing data payload received
+    161110 predicted acknowledgments
+    TCPSackRecovery: 307
+    Detected reordering 897 times using SACK
+    1 congestion windows fully recovered without slow start
+    TCPDSACKUndo: 67
+    84 congestion windows recovered without slow start after partial ack
+    TCPLostRetransmit: 2093
+    TCPSackFailures: 12
+    1 timeouts in loss state
+    393 fast retransmits
+    6 retransmits in slow start
+    TCPTimeouts: 2907
+    TCPLossProbes: 2459
+    TCPLossProbeRecovery: 959
+    TCPSackRecoveryFail: 9
+    TCPBacklogCoalesce: 1706
+    TCPDSACKOldSent: 3541
+    TCPDSACKOfoSent: 823
+    TCPDSACKRecv: 1105
+    TCPDSACKOfoRecv: 4
+    393 connections reset due to unexpected data
+    87 connections reset due to early user close
+    296 connections aborted due to timeout
+    TCPSACKDiscard: 98
+    TCPDSACKIgnoredOld: 2
+    TCPDSACKIgnoredNoUndo: 416
+    TCPSpuriousRTOs: 2
+    TCPSackShifted: 560
+    TCPSackMerged: 846
+    TCPSackShiftFallback: 2285
+    TCPRcvCoalesce: 585885
+    TCPOFOQueue: 417702
+    TCPOFOMerge: 758
+    TCPChallengeACK: 11
+    TCPSYNChallenge: 12
+    TCPSpuriousRtxHostQueues: 18
+    TCPAutoCorking: 35548
+    TCPFromZeroWindowAdv: 1
+    TCPToZeroWindowAdv: 1
+    TCPWantZeroWindowAdv: 20
+    TCPSynRetrans: 63
+    TCPOrigDataSent: 383586
+    TCPHystartTrainDetect: 18
+    TCPHystartTrainCwnd: 609
+    TCPHystartDelayDetect: 22
+    TCPHystartDelayCwnd: 1203
+    TCPACKSkippedPAWS: 1
+    TCPACKSkippedSeq: 81
+    TCPACKSkippedChallenge: 3
+    TCPKeepAlive: 19671
+    TCPDelivered: 386825
+    TCPAckCompressed: 58130
+    TcpTimeoutRehash: 2611
+    TCPDSACKRecvSegs: 1003
+    TCPDSACKIgnoredDubious: 106
+IpExt:
+    InNoRoutes: 4
+    InMcastPkts: 2238
+    OutMcastPkts: 2441
+    InBcastPkts: 13
+    InOctets: 4155106827
+    OutOctets: 916520116
+    InMcastOctets: 344178
+    OutMcastOctets: 449873
+    InBcastOctets: 2514
+    InNoECTPkts: 3071035
+    InECT0Pkts: 7544
+    InCEPkts: 527
+MPTcpExt:

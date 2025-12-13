@@ -1,0 +1,19 @@
+=== lsof snapshot at Mon Dec  8 00:23:53 MSK 2025 ===
+COMMAND      PID  USER   FD      TYPE             DEVICE SIZE/OFF     NODE NAME
+app_linux 714541 artem  cwd       DIR              259,6     4096  9971987 /home/artem/Repositories/Program-Optimization-2025
+app_linux 714541 artem  rtd       DIR              259,5     4096        2 /
+app_linux 714541 artem  txt       REG              259,6  8104963 10639092 /home/artem/Repositories/Program-Optimization-2025/app_linux_amd64
+app_linux 714541 artem    0r      CHR                1,3      0t0        5 /dev/null
+app_linux 714541 artem    1u      CHR              136,2      0t0        5 /dev/pts/2
+app_linux 714541 artem    2u      CHR              136,2      0t0        5 /dev/pts/2
+app_linux 714541 artem    3w      REG              259,6  1259437  9978368 /home/artem/Repositories/Program-Optimization-2025/mystery_app.log
+app_linux 714541 artem    4u  a_inode               0,16        0     1062 [eventpoll:5,6]
+app_linux 714541 artem    5u  a_inode               0,16        0     1062 [eventfd:579]
+app_linux 714541 artem    6u     IPv6            5486932      0t0      TCP *:http-alt (LISTEN)
+app_linux 714541 artem   35r  a_inode               0,16        0     1062 inotify
+app_linux 714541 artem   37u  netlink                         0t0    50771 ROUTE
+app_linux 714541 artem   43w      REG              259,6        0  9965000 /home/artem/.config/Cursor/logs/20251207T152833/ptyhost.log
+app_linux 714541 artem   44u      CHR                5,2      0t0       89 /dev/ptmx
+app_linux 714541 artem   46u     unix 0x0000000000000000      0t0    44708 type=STREAM (CONNECTED)
+app_linux 714541 artem   48u      CHR                5,2      0t0       89 /dev/ptmx
+app_linux 714541 artem  103r      REG              259,5   718769  3971881 /usr/share/cursor/v8_context_snapshot.bin (deleted)

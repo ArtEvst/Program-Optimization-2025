@@ -1,0 +1,886 @@
+{
+  "metadata": {
+    "timestamp": "20251208_002352",
+    "app_path": "/home/artem/Repositories/Program-Optimization-2025/app_linux_amd64",
+    "app_args": "",
+    "interval": 1,
+    "duration": 600,
+    "level": 3,
+    "hostname": "artem-XENIA-15",
+    "kernel": "6.14.0-36-generic",
+    "cpus": 16,
+    "memory_kb": 32443528
+  },
+  "results": {
+    "cpu": {
+      "subsystem": "cpu",
+      "metrics": {
+        "vmstat": {
+          "run_queue": {
+            "min": 0.0,
+            "max": 31.0,
+            "mean": 0.94,
+            "median": 0.0,
+            "stdev": 1.7977169717498718
+          },
+          "blocked": {
+            "min": 0.0,
+            "max": 1.0,
+            "mean": 0.016666666666666666,
+            "median": 0.0,
+            "stdev": 0.12812591191634976
+          },
+          "context_switches": {
+            "min": 6.0,
+            "max": 33987.0,
+            "mean": 9384.143333333333,
+            "median": 7865.5,
+            "stdev": 3888.6127742811736
+          },
+          "interrupts": {
+            "min": 6278.0,
+            "max": 48867.0,
+            "mean": 9289.628333333334,
+            "median": 8262.0,
+            "stdev": 2946.0388408194117
+          }
+        },
+        "mpstat": {
+          "all": {
+            "user": {
+              "min": 0.56,
+              "max": 9.0,
+              "mean": 1.5324459234608985,
+              "median": 1.13,
+              "stdev": 1.1261924824325196
+            },
+            "system": {
+              "min": 0.25,
+              "max": 8.88,
+              "mean": 3.6836772046589017,
+              "median": 3.28,
+              "stdev": 1.1664820139902885
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 2.58,
+              "mean": 0.03396006655574043,
+              "median": 0.0,
+              "stdev": 0.1120132063761333
+            },
+            "idle": {
+              "min": 84.05,
+              "max": 99.19,
+              "mean": 94.71217970049916,
+              "median": 95.49,
+              "stdev": 1.916467603253595
+            }
+          },
+          "0": {
+            "user": {
+              "min": 0.0,
+              "max": 29.7,
+              "mean": 1.4887188019966722,
+              "median": 1.01,
+              "stdev": 1.9423306933842555
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.88,
+              "mean": 4.010249584026623,
+              "median": 4.0,
+              "stdev": 1.8427032056928376
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.01,
+              "mean": 0.021630615640599003,
+              "median": 0.0,
+              "stdev": 0.14537424116553005
+            },
+            "idle": {
+              "min": 57.43,
+              "max": 100.0,
+              "mean": 94.25881863560733,
+              "median": 94.95,
+              "stdev": 3.147347894453169
+            }
+          },
+          "1": {
+            "user": {
+              "min": 0.0,
+              "max": 27.0,
+              "mean": 1.5840765391014975,
+              "median": 1.01,
+              "stdev": 2.139524913183299
+            },
+            "system": {
+              "min": 0.0,
+              "max": 10.2,
+              "mean": 3.6715474209650583,
+              "median": 3.06,
+              "stdev": 1.928075318765021
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.01,
+              "mean": 0.058302828618968384,
+              "median": 0.0,
+              "stdev": 0.2342486886665229
+            },
+            "idle": {
+              "min": 71.0,
+              "max": 100.0,
+              "mean": 94.58118136439268,
+              "median": 94.95,
+              "stdev": 3.00697912120877
+            }
+          },
+          "2": {
+            "user": {
+              "min": 0.0,
+              "max": 10.68,
+              "mean": 1.5884359400998336,
+              "median": 1.01,
+              "stdev": 1.7246409915224357
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 3.675191347753744,
+              "median": 3.06,
+              "stdev": 1.860872108714535
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.02,
+              "mean": 0.046505823627287855,
+              "median": 0.0,
+              "stdev": 0.21018984367160917
+            },
+            "idle": {
+              "min": 83.84,
+              "max": 100.0,
+              "mean": 94.62001663893511,
+              "median": 95.0,
+              "stdev": 2.864635549778718
+            }
+          },
+          "3": {
+            "user": {
+              "min": 0.0,
+              "max": 13.4,
+              "mean": 1.5362562396006656,
+              "median": 1.01,
+              "stdev": 1.63546969631515
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 3.4965058236272877,
+              "median": 3.03,
+              "stdev": 1.913161808032982
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.02,
+              "mean": 0.02324459234608985,
+              "median": 0.0,
+              "stdev": 0.1504303440407172
+            },
+            "idle": {
+              "min": 79.17,
+              "max": 100.0,
+              "mean": 94.9024459234609,
+              "median": 95.05,
+              "stdev": 2.86657853677298
+            }
+          },
+          "4": {
+            "user": {
+              "min": 0.0,
+              "max": 10.2,
+              "mean": 1.5404492512479202,
+              "median": 1.01,
+              "stdev": 1.450116994534213
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 3.719983361064892,
+              "median": 3.06,
+              "stdev": 1.8644678864820077
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.03,
+              "mean": 0.023227953410981696,
+              "median": 0.0,
+              "stdev": 0.15032264062333112
+            },
+            "idle": {
+              "min": 84.69,
+              "max": 100.0,
+              "mean": 94.68460898502495,
+              "median": 95.0,
+              "stdev": 2.6424434188554478
+            }
+          },
+          "5": {
+            "user": {
+              "min": 0.0,
+              "max": 11.76,
+              "mean": 1.6929783693843594,
+              "median": 1.01,
+              "stdev": 1.6808224022378657
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 3.7273710482529117,
+              "median": 3.03,
+              "stdev": 1.8749105962046295
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.02,
+              "mean": 0.018302828618968387,
+              "median": 0.0,
+              "stdev": 0.13391831394044745
+            },
+            "idle": {
+              "min": 80.81,
+              "max": 100.0,
+              "mean": 94.54457570715475,
+              "median": 95.0,
+              "stdev": 2.7961801673012547
+            }
+          },
+          "6": {
+            "user": {
+              "min": 0.0,
+              "max": 16.0,
+              "mean": 1.4968718801996672,
+              "median": 1.01,
+              "stdev": 1.6864208248708146
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 3.6251580698835273,
+              "median": 3.06,
+              "stdev": 1.8284952875626819
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.0,
+              "mean": 0.014908485856905159,
+              "median": 0.0,
+              "stdev": 0.12074642828894312
+            },
+            "idle": {
+              "min": 80.61,
+              "max": 100.0,
+              "mean": 94.8463394342762,
+              "median": 95.0,
+              "stdev": 2.7802227568893967
+            }
+          },
+          "7": {
+            "user": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 1.6367054908485856,
+              "median": 1.01,
+              "stdev": 1.6264180873276302
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.88,
+              "mean": 3.452412645590682,
+              "median": 3.03,
+              "stdev": 1.8264929973695005
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.02,
+              "mean": 0.021697171381031614,
+              "median": 0.0,
+              "stdev": 0.1458222027287074
+            },
+            "idle": {
+              "min": 84.16,
+              "max": 100.0,
+              "mean": 94.87424292845257,
+              "median": 95.05,
+              "stdev": 2.7090462283899983
+            }
+          },
+          "8": {
+            "user": {
+              "min": 0.0,
+              "max": 13.13,
+              "mean": 1.4270049916805325,
+              "median": 1.01,
+              "stdev": 1.635483725071895
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 3.420698835274542,
+              "median": 3.03,
+              "stdev": 1.8351680697278494
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.01,
+              "mean": 0.014908485856905159,
+              "median": 0.0,
+              "stdev": 0.12074780858413214
+            },
+            "idle": {
+              "min": 83.67,
+              "max": 100.0,
+              "mean": 95.11404326123127,
+              "median": 95.96,
+              "stdev": 2.744781556236976
+            }
+          },
+          "9": {
+            "user": {
+              "min": 0.0,
+              "max": 10.1,
+              "mean": 1.3984525790349418,
+              "median": 1.01,
+              "stdev": 1.5224723647730043
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.88,
+              "mean": 3.6423460898502498,
+              "median": 3.06,
+              "stdev": 1.944323786484353
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.01,
+              "mean": 0.026622296173044926,
+              "median": 0.0,
+              "stdev": 0.16081170801712624
+            },
+            "idle": {
+              "min": 83.17,
+              "max": 100.0,
+              "mean": 94.92084858569052,
+              "median": 95.88,
+              "stdev": 2.8195385163832802
+            }
+          },
+          "10": {
+            "user": {
+              "min": 0.0,
+              "max": 14.14,
+              "mean": 1.3647088186356073,
+              "median": 1.01,
+              "stdev": 1.406519803180449
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.11,
+              "mean": 3.6172712146422628,
+              "median": 3.03,
+              "stdev": 1.875361620591263
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.0,
+              "mean": 0.014875207986688852,
+              "median": 0.0,
+              "stdev": 0.12047417178659085
+            },
+            "idle": {
+              "min": 79.8,
+              "max": 100.0,
+              "mean": 94.99810316139767,
+              "median": 95.05,
+              "stdev": 2.6361438496422487
+            }
+          },
+          "11": {
+            "user": {
+              "min": 0.0,
+              "max": 19.8,
+              "mean": 1.6692179700499168,
+              "median": 1.01,
+              "stdev": 1.885146825601799
+            },
+            "system": {
+              "min": 0.0,
+              "max": 11.88,
+              "mean": 3.7429950083194674,
+              "median": 3.06,
+              "stdev": 1.8189026036711553
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.02,
+              "mean": 0.033277870216306155,
+              "median": 0.0,
+              "stdev": 0.17924212021580324
+            },
+            "idle": {
+              "min": 73.27,
+              "max": 99.01,
+              "mean": 94.55104825291181,
+              "median": 95.0,
+              "stdev": 2.9458624202997736
+            }
+          },
+          "12": {
+            "user": {
+              "min": 0.0,
+              "max": 13.13,
+              "mean": 1.483710482529118,
+              "median": 1.01,
+              "stdev": 1.5463435504569913
+            },
+            "system": {
+              "min": 0.0,
+              "max": 10.1,
+              "mean": 3.628369384359401,
+              "median": 3.06,
+              "stdev": 1.8383728321519694
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.01,
+              "mean": 0.03331114808652246,
+              "median": 0.0,
+              "stdev": 0.17942552222444005
+            },
+            "idle": {
+              "min": 80.81,
+              "max": 100.0,
+              "mean": 94.8528452579035,
+              "median": 95.0,
+              "stdev": 2.688143298080475
+            }
+          },
+          "13": {
+            "user": {
+              "min": 0.0,
+              "max": 12.37,
+              "mean": 1.506505823627288,
+              "median": 1.01,
+              "stdev": 1.7395023532750284
+            },
+            "system": {
+              "min": 0.0,
+              "max": 12.0,
+              "mean": 3.507038269550749,
+              "median": 3.03,
+              "stdev": 1.8621802312163558
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 41.84,
+              "mean": 0.1229118136439268,
+              "median": 0.0,
+              "stdev": 1.7249845430834656
+            },
+            "idle": {
+              "min": 53.06,
+              "max": 100.0,
+              "mean": 94.85685524126455,
+              "median": 95.1,
+              "stdev": 3.381932868544749
+            }
+          },
+          "14": {
+            "user": {
+              "min": 0.0,
+              "max": 11.46,
+              "mean": 1.6219800332778702,
+              "median": 1.01,
+              "stdev": 1.6934205737502617
+            },
+            "system": {
+              "min": 0.0,
+              "max": 12.12,
+              "mean": 3.7770382695507485,
+              "median": 3.06,
+              "stdev": 1.983995181496081
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.02,
+              "mean": 0.051347753743760396,
+              "median": 0.0,
+              "stdev": 0.22001063731657594
+            },
+            "idle": {
+              "min": 80.81,
+              "max": 100.0,
+              "mean": 94.5326622296173,
+              "median": 95.0,
+              "stdev": 3.044393738341733
+            }
+          },
+          "15": {
+            "user": {
+              "min": 0.0,
+              "max": 14.58,
+              "mean": 1.4137437603993344,
+              "median": 1.01,
+              "stdev": 1.505583871536832
+            },
+            "system": {
+              "min": 1.0,
+              "max": 12.0,
+              "mean": 4.184009983361065,
+              "median": 4.0,
+              "stdev": 1.9421879568929898
+            },
+            "iowait": {
+              "min": 0.0,
+              "max": 1.02,
+              "mean": 0.02670549084858569,
+              "median": 0.0,
+              "stdev": 0.16131478993921688
+            },
+            "idle": {
+              "min": 78.12,
+              "max": 99.0,
+              "mean": 94.37544093178036,
+              "median": 94.95,
+              "stdev": 2.8532676904890053
+            }
+          }
+        },
+        "context_switches": {},
+        "loadavg": {
+          "load1": {
+            "min": 0.37,
+            "max": 0.95,
+            "mean": 0.6073063973063973,
+            "median": 0.58,
+            "stdev": 0.13921903493844134
+          }
+        },
+        "threads": {
+          "min": 5.0,
+          "max": 5.0,
+          "mean": 5.0,
+          "median": 5.0,
+          "stdev": 0.0
+        }
+      },
+      "anomalies": [],
+      "summary": "Found 0 anomalies (0 high/critical severity)"
+    },
+    "memory": {
+      "subsystem": "memory",
+      "metrics": {
+        "rss": {
+          "min": 5740.0,
+          "max": 6284.0,
+          "mean": 6018.655462184874,
+          "median": 6020.0,
+          "stdev": 153.22620527423032,
+          "growth_percent": 6.831678455798257
+        },
+        "pagefaults": {
+          "minor_faults": {
+            "min": 0.0,
+            "max": 4.0,
+            "mean": 0.23154362416107382,
+            "median": 0.0,
+            "stdev": 0.508824613368265
+          },
+          "major_faults": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          }
+        },
+        "system_memory": {
+          "available": {
+            "min": 22331292.0,
+            "max": 22570680.0,
+            "mean": 22490767.891341258,
+            "median": 22495736.0,
+            "stdev": 37770.07935115115
+          },
+          "total_kb": 32443528,
+          "min_available_percent": 68.83126890515729
+        },
+        "vmstat": {
+          "swap_in": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          },
+          "swap_out": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          }
+        }
+      },
+      "anomalies": [],
+      "summary": "Found 0 anomalies (0 high/critical severity)"
+    },
+    "disk": {
+      "subsystem": "disk",
+      "metrics": {
+        "iostat": {
+          "devices": {},
+          "await": {
+            "min": 0.0,
+            "max": 136.0,
+            "mean": 30.749579124579125,
+            "median": 29.0,
+            "stdev": 15.188577706287527
+          },
+          "utilization": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          }
+        },
+        "process_io": {
+          "syscalls_write": {
+            "min": 15.0,
+            "max": 7419.0,
+            "mean": 3675.079391891892,
+            "median": 3681.0,
+            "stdev": 2154.360794279021
+          },
+          "bytes_written": {
+            "min": 8192.0,
+            "max": 6832128.0,
+            "mean": 3393273.081081081,
+            "median": 3325952.0,
+            "stdev": 1997027.637197816
+          },
+          "avg_write_size": 921.6553214478661
+        },
+        "cache": {
+          "dirty": {
+            "min": 552.0,
+            "max": 6344.0,
+            "mean": 2115.5345699831364,
+            "median": 1596.0,
+            "stdev": 1207.194860682246
+          },
+          "writeback": {
+            "min": 0.0,
+            "max": 364.0,
+            "mean": 1.4772344013490726,
+            "median": 0.0,
+            "stdev": 16.342715888395496
+          }
+        }
+      },
+      "anomalies": [
+        {
+          "subsystem": "disk",
+          "severity": "medium",
+          "metric": "small_writes",
+          "description": "Many small write operations detected - consider buffering",
+          "value": "922 bytes/write",
+          "threshold": "4096 bytes",
+          "timestamp": null
+        }
+      ],
+      "summary": "Found 1 anomalies (0 high/critical severity)"
+    },
+    "network": {
+      "subsystem": "network",
+      "metrics": {
+        "connections": {
+          "time_wait": {
+            "min": 0.0,
+            "max": 86.0,
+            "mean": 7.487179487179487,
+            "median": 0.0,
+            "stdev": 22.59281290459522
+          },
+          "close_wait": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          },
+          "established": {
+            "min": 40.0,
+            "max": 52.0,
+            "mean": 46.0,
+            "median": 46.0,
+            "stdev": 1.7798337616693538
+          }
+        },
+        "queues": {
+          "recv_q": {
+            "min": 0.0,
+            "max": 81.0,
+            "mean": 0.3716216216216216,
+            "median": 0.0,
+            "stdev": 5.268468160362816
+          },
+          "send_q": {
+            "min": 0.0,
+            "max": 183939.0,
+            "mean": 949.668918918919,
+            "median": 0.0,
+            "stdev": 9227.940104950572
+          }
+        },
+        "tcp_stats": {
+          "retransmits": {
+            "min": 0.0,
+            "max": 5.0,
+            "mean": 0.08967851099830795,
+            "median": 0.0,
+            "stdev": 0.46257759572083024
+          },
+          "connection_failures": {
+            "min": 0.0,
+            "max": 3.0,
+            "mean": 0.0676818950930626,
+            "median": 0.0,
+            "stdev": 0.3619455998928931
+          }
+        },
+        "interface": {
+          "rx_errors": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          },
+          "tx_errors": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          },
+          "rx_drops": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          }
+        }
+      },
+      "anomalies": [
+        {
+          "subsystem": "network",
+          "severity": "medium",
+          "metric": "send_queue",
+          "description": "High Send-Q - network congestion or slow receiver",
+          "value": 183939.0,
+          "threshold": 10000,
+          "timestamp": null
+        },
+        {
+          "subsystem": "network",
+          "severity": "medium",
+          "metric": "connection_failures",
+          "description": "TCP connection failures detected",
+          "value": 40,
+          "threshold": 10,
+          "timestamp": null
+        }
+      ],
+      "summary": "Found 2 anomalies (0 high/critical severity)"
+    },
+    "kernel": {
+      "subsystem": "kernel",
+      "metrics": {
+        "softirq": {
+          "NET_RX": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          },
+          "NET_TX": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          }
+        },
+        "ksoftirqd": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "stdev": 0.0
+        },
+        "cpu_time": {
+          "irq": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "stdev": 0.0
+          },
+          "softirq": {
+            "min": 0.0,
+            "max": 1.0,
+            "mean": 0.042724609375,
+            "median": 0.0,
+            "stdev": 0.2022478932362209
+          }
+        }
+      },
+      "anomalies": [],
+      "summary": "Found 0 anomalies (0 high/critical severity)"
+    }
+  },
+  "anomalies": [
+    {
+      "subsystem": "disk",
+      "severity": "medium",
+      "metric": "small_writes",
+      "description": "Many small write operations detected - consider buffering",
+      "value": "922 bytes/write",
+      "threshold": "4096 bytes",
+      "timestamp": null
+    },
+    {
+      "subsystem": "network",
+      "severity": "medium",
+      "metric": "send_queue",
+      "description": "High Send-Q - network congestion or slow receiver",
+      "value": 183939.0,
+      "threshold": 10000,
+      "timestamp": null
+    },
+    {
+      "subsystem": "network",
+      "severity": "medium",
+      "metric": "connection_failures",
+      "description": "TCP connection failures detected",
+      "value": 40,
+      "threshold": 10,
+      "timestamp": null
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+=== pmap -x at Mon Dec  8 00:23:53 MSK 2025 ===
+714541:   /home/artem/Repositories/Program-Optimization-2025/app_linux_amd64
+Address           Kbytes     RSS   Dirty Mode  Mapping
+0000000000400000    2508    2316       0 r-x-- app_linux_amd64
+0000000000673000    2676    2036       0 r---- app_linux_amd64
+0000000000910000     300     236      48 rw--- app_linux_amd64
+000000000095b000     260      84      84 rw---   [ anon ]
+000000c000000000    4096     876     876 rw---   [ anon ]
+000000c000400000   61440       0       0 -----   [ anon ]
+000074a0f1a20000     512      32      32 rw---   [ anon ]
+000074a0f1aa0000    1408       4       4 rw---   [ anon ]
+000074a0f1c00000   32768       4       4 rw---   [ anon ]
+000074a0f3c00000  263680       0       0 -----   [ anon ]
+000074a103d80000       4       4       4 rw---   [ anon ]
+000074a103d81000  260604       0       0 -----   [ anon ]
+000074a113c00000  263680       0       0 -----   [ anon ]
+000074a123d80000       4       4       4 rw---   [ anon ]
+000074a123d81000  293564       0       0 -----   [ anon ]
+000074a135c30000       4       4       4 rw---   [ anon ]
+000074a135c31000   36692       0       0 -----   [ anon ]
+000074a138006000       4       4       4 rw---   [ anon ]
+000074a138007000    4068       0       0 -----   [ anon ]
+000074a13840b000     256      20      20 rw---   [ anon ]
+000074a13844b000      64       4       4 rw---   [ anon ]
+000074a13845b000      64       4       4 rw---   [ anon ]
+000074a13846b000    1024       4       4 rw---   [ anon ]
+000074a13856b000      72      12      12 rw---   [ anon ]
+000074a13857d000     512       0       0 -----   [ anon ]
+000074a1385fd000       4       4       4 rw---   [ anon ]
+000074a1385fe000     508       0       0 -----   [ anon ]
+000074a13867d000     128       4       4 rw---   [ anon ]
+000074a13869d000     256      60      60 rw---   [ anon ]
+000074a1386dd000       8       0       0 r----   [ anon ]
+000074a1386df000       8       0       0 r----   [ anon ]
+000074a1386e1000       8       8       0 r-x--   [ anon ]
+00007ffe3356e000     136      16      16 rw---   [ stack ]
+ffffffffff600000       4       0       0 --x--   [ anon ]
+---------------- ------- ------- ------- 
+total kB         1231324    5740    1192
+
+=== pmap -XX (extended) at Mon Dec  8 00:23:53 MSK 2025 ===
+714541:   /home/artem/Repositories/Program-Optimization-2025/app_linux_amd64
+         Address Perm   Offset Device    Inode    Size KernelPageSize MMUPageSize  Rss  Pss Pss_Dirty Shared_Clean Shared_Dirty Private_Clean Private_Dirty Referenced Anonymous KSM LazyFree AnonHugePages ShmemPmdMapped FilePmdMapped Shared_Hugetlb Private_Hugetlb Swap SwapPss Locked THPeligible ProtectionKey                 VmFlags Mapping
+        00400000 r-xp 00000000 103:06 10639092    2508              4           4 2316 2316         0            0            0          2316             0       2316         0   0        0             0              0             0              0               0    0       0      0           0             0       rd ex mr mw me sd app_linux_amd64
+        00673000 r--p 00273000 103:06 10639092    2676              4           4 2036 2036         0            0            0          2036             0       2036         0   0        0             0              0             0              0               0    0       0      0           0             0          rd mr mw me sd app_linux_amd64
+        00910000 rw-p 00510000 103:06 10639092     300              4           4  236  236        48            0            0           188            48        236        48   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd app_linux_amd64
+        0095b000 rw-p 00000000  00:00        0     260              4           4   84   84        84            0            0             0            84         84        84   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd 
+      c000000000 rw-p 00000000  00:00        0    4096              4           4  876  876       876            0            0             0           876        876       876   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: heap]
+      c000400000 ---p 00000000  00:00        0   61440              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: heap reservation]
+    74a0f1a20000 rw-p 00000000  00:00        0     512              4           4   32   32        32            0            0             0            32         32        32   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: immortal metadata]
+    74a0f1aa0000 rw-p 00000000  00:00        0    1408              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: profiler hash buckets]
+    74a0f1c00000 rw-p 00000000  00:00        0   32768              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0 rd wr mr mw me ac sd nh [anon: Go: heap index]
+    74a0f3c00000 ---p 00000000  00:00        0  263680              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: scavenge index]
+    74a103d80000 rw-p 00000000  00:00        0       4              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: scavenge index]
+    74a103d81000 ---p 00000000  00:00        0  260604              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: scavenge index]
+    74a113c00000 ---p 00000000  00:00        0  263680              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: page summary]
+    74a123d80000 rw-p 00000000  00:00        0       4              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: page alloc]
+    74a123d81000 ---p 00000000  00:00        0  293564              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: page summary]
+    74a135c30000 rw-p 00000000  00:00        0       4              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: page alloc]
+    74a135c31000 ---p 00000000  00:00        0   36692              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: page summary]
+    74a138006000 rw-p 00000000  00:00        0       4              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: page alloc]
+    74a138007000 ---p 00000000  00:00        0    4068              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: page summary]
+    74a13840b000 rw-p 00000000  00:00        0     256              4           4   20   20        20            0            0             0            20         20        20   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: immortal metadata]
+    74a13844b000 rw-p 00000000  00:00        0      64              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: gc bits]
+    74a13845b000 rw-p 00000000  00:00        0      64              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: allspans array]
+    74a13846b000 rw-p 00000000  00:00        0    1024              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0 rd wr mr mw me ac sd nh [anon: Go: page alloc index]
+    74a13856b000 rw-p 00000000  00:00        0      72              4           4   12   12        12            0            0             0            12         12        12   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: immortal metadata]
+    74a13857d000 ---p 00000000  00:00        0     512              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: page summary]
+    74a1385fd000 rw-p 00000000  00:00        0       4              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: page alloc]
+    74a1385fe000 ---p 00000000  00:00        0     508              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0             mr mw me sd [anon: Go: page summary]
+    74a13867d000 rw-p 00000000  00:00        0     128              4           4    4    4         4            0            0             0             4          4         4   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: page alloc]
+    74a13869d000 rw-p 00000000  00:00        0     256              4           4   60   60        60            0            0             0            60         60        60   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me ac sd [anon: Go: immortal metadata]
+    74a1386dd000 r--p 00000000  00:00        0       8              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0    rd mr pf io de dd sd [vvar]
+    74a1386df000 r--p 00000000  00:00        0       8              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0    rd mr pf io de dd sd [vvar_vclock]
+    74a1386e1000 r-xp 00000000  00:00        0       8              4           4    8    0         0            8            0             0             0          8         0   0        0             0              0             0              0               0    0       0      0           0             0    rd ex mr mw me de sd [vdso]
+    7ffe3356e000 rw-p 00000000  00:00        0     136              4           4   16   16        16            0            0             0            16         16        16   0        0             0              0             0              0               0    0       0      0           0             0    rd wr mr mw me gd ac [stack]
+ffffffffff600000 --xp 00000000  00:00        0       4              4           4    0    0         0            0            0             0             0          0         0   0        0             0              0             0              0               0    0       0      0           0             0                      ex [vsyscall]
+                                               ======= ============== =========== ==== ==== ========= ============ ============ ============= ============= ========== ========= === ======== ============= ============== ============= ============== =============== ==== ======= ====== =========== ============= 
+                                               1231324            136         136 5740 5732      1192            8            0          4540          1192       5740      1192   0        0             0              0             0              0               0    0       0      0           0             0 KB 
