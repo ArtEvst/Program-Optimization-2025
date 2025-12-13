@@ -1,0 +1,12 @@
+{
+    "timestamp": "20251208_002352",
+    "app_path": "/home/artem/Repositories/Program-Optimization-2025/app_linux_amd64",
+    "app_args": "",
+    "interval": 1,
+    "duration": 600,
+    "level": 3,
+    "hostname": "artem-XENIA-15",
+    "kernel": "6.14.0-36-generic",
+    "cpus": 16,
+    "memory_kb": 32443528
+}

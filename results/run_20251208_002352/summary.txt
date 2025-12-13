@@ -1,0 +1,27 @@
+================================================================================
+Performance Analysis Summary
+================================================================================
+Run Timestamp: 20251208_002352
+Target Application: /home/artem/Repositories/Program-Optimization-2025/app_linux_amd64
+Target PID: 714541
+Analysis Level: 3
+Duration: 600s
+Interval: 1s
+
+Output Directory: /home/artem/Repositories/Program-Optimization-2025/results/run_20251208_002352
+
+Collected Data:
+  - cpu: 8 files
+  - memory: 6 files
+  - disk: 7 files
+  - network: 9 files
+  - kernel: 10 files
+
+Next Steps:
+  1. Run analyze.py to parse and analyze the collected data
+  2. Run generate_report.py to create a detailed report
+
+Commands:
+  python3 /home/artem/Repositories/Program-Optimization-2025/scripts/analyze.py /home/artem/Repositories/Program-Optimization-2025/results/run_20251208_002352
+  python3 /home/artem/Repositories/Program-Optimization-2025/scripts/generate_report.py /home/artem/Repositories/Program-Optimization-2025/results/run_20251208_002352
+================================================================================

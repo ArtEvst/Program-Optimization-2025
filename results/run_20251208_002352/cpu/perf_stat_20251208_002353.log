@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '714541':
+
+        3562244197      cycles                                                                
+        2868215424      instructions                     #    0.81  insn per cycle            
+          31648018      cache-misses                     #   33.94% of all cache refs         
+          93246548      cache-references                                                      
+             59988      context-switches                                                      
+
+     600.100668272 seconds time elapsed
+

@@ -1,0 +1,4 @@
+Error:	File /sys/kernel/tracing//events/raw_syscalls/sys_(enter|exit) not found.
+Hint:	Perhaps this kernel misses some CONFIG_ setting to enable this feature?.
+
+perf trace not available or permission denied
